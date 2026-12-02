@@ -6,7 +6,7 @@ import Link from "next/link"
 import Image from "next/image"
 import { Button } from "@/components/ui/button"
 import { Input } from "@/components/ui/input"
-import { Github, ExternalLink,  Search, Filter, Code, Layout, Database, Server, Globe } from "lucide-react"
+import { Github, ExternalLink, Search, Filter, Code, Layout, Database, Server, Globe, Bot, PhoneCall } from "lucide-react"
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select"
 
 // Project type definition
@@ -14,11 +14,12 @@ interface Project {
   id: number
   title: string
   description: string
-  image: string
+  // A private project has no screenshot, code or demo link to show.
+  image?: string
   tags: string[]
   category: string
-  github: string
-  demo: string
+  github?: string
+  demo?: string
   featured: boolean
 }
 
@@ -27,16 +28,24 @@ export default function ProjectsPage() {
   const allProjects: Project[] = [
     {
       id: 1,
+      category: "AI & Automation",
+      featured: true,
+      title: "AI Voice Receptionist for Dental Practices",
+      description: "A live AI receptionist (my own SaaS) that answers practices' phone calls in real time, books appointments, takes messages and answers questions from each practice's own knowledge base. Built with healthcare privacy controls: AI and recording disclosures, encrypted patient data, an audit log and consent checks.",
+      tags: ["Gemini Live (Vertex AI)", "Twilio", "Speech-to-Text", "RAG", "Django", "Next.js", "PostgreSQL", "Celery"],
+    },
+    {
+      id: 2,
       category: "Full Stack",
       featured: true,
       title: "NYC Hilux Limo Service",
-      description: "Premium limousine service platform serving the greater New York City area. Complete booking management system with admin dashboard, driver portal, and customer interface for seamless luxury transportation services.",
-      image: "/limo-service.jpg",
+      description: "Website and online booking for a New York black car and airport car service: two-step booking with multi-stop routes and vehicle choice, customer accounts and booking history, admin dashboard and driver portal, and search-optimised airport pages.",
+      image: "/hero.png",
       tags: ["Next.js", "Django", "PostgreSQL", "Admin Panel", "Driver Portal", "User Portal", "REST APIs", "Full Stack"],
       github: "https://github.com/mimcry/nyc-hilux-limo-service",
-      demo: "https://nyc-hilux-limo-demo.vercel.app/",
+      demo: "https://www.nychiluxlimo.com/",
     },
-      ]
+  ]
   const sections = [
     "home",
     "about",
@@ -75,6 +84,8 @@ export default function ProjectsPage() {
         return <Code className="h-4 w-4" />
       case "Mobile":
         return <Globe className="h-4 w-4" />
+      case "AI & Automation":
+        return <Bot className="h-4 w-4" />
       default:
         return <Database className="h-4 w-4" />
     }
@@ -150,15 +161,21 @@ export default function ProjectsPage() {
                 <div className="bg-white/5 backdrop-blur-sm border border-white/10 rounded-xl overflow-hidden hover:border-purple-500/50 transition-all duration-300 h-full flex flex-col">
                   <div className="relative h-48 overflow-hidden">
                   
-                    <Image
-                      src={project.image || "/placeholder.svg"}
-                      alt={project.title}
-                      fill
-                      className="object-cover transition-transform duration-500 group-hover:scale-110"
-                    />
+                    {project.image ? (
+                      <Image
+                        src={project.image}
+                        alt={project.title}
+                        fill
+                        className="object-cover transition-transform duration-500 group-hover:scale-110"
+                      />
+                    ) : (
+                      <div className="absolute inset-0 bg-gradient-to-br from-purple-600/40 to-cyan-600/40 flex items-center justify-center">
+                        <PhoneCall className="h-16 w-16 text-white/90" />
+                      </div>
+                    )}
                     <div className="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end justify-center p-4">
                       <div className="flex gap-4">
-                        <Link href={project.github} target="_blank" rel="noopener noreferrer">
+                        {project.github && <Link href={project.github} target="_blank" rel="noopener noreferrer">
                           <Button
                             size="sm"
                             variant="outline"
@@ -166,8 +183,8 @@ export default function ProjectsPage() {
                           >
                             <Github className="h-4 w-4 mr-2" /> Code
                           </Button>
-                        </Link>
-                       {project.demo !== " " && <Link href={project.demo} target="_blank" rel="noopener noreferrer">
+                        </Link>}
+                       {project.demo && <Link href={project.demo} target="_blank" rel="noopener noreferrer">
                           <Button
                             size="sm"
                             variant="outline"

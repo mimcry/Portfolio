@@ -11,9 +11,9 @@ import {
   ChevronDown,
   ExternalLink,
   Code,
-  Layers,
- 
+  Bot,
   BookCopy,
+  PhoneCall,
 } from "lucide-react";
 
 import Link from "next/link";
@@ -70,15 +70,19 @@ export default function Portfolio() {
 
 
   const skills = [
+    { name: "LLMs & Prompt Engineering", level: 85 },
+    { name: "Gemini / Vertex AI", level: 80 },
+    { name: "Real-time Voice AI", level: 80 },
+    { name: "RAG & Embeddings", level: 75 },
+    { name: "AI Automation", level: 85 },
+    { name: "n8n", level: 80 },
+    { name: "Python", level: 80 },
+    { name: "Django", level: 80 },
     { name: "React", level: 90 },
-    { name: "JavaScript", level: 85 },
-    { name: "TypeScript", level: 80 },
-    { name: "Next.js", level: 85 },
-    { name: "Python", level: 75 },
-    { name: "Django", level: 70 },
+    { name: "React Native", level: 85 },
+    { name: "TypeScript", level: 85 },
+    { name: "Next.js", level: 90 },
     { name: "FastAPI", level: 65 },
-    { name: "AI Automation", level: 80 },
-    { name: "n8n", level: 75 },
     { name: "CSS/SCSS", level: 80 },
     { name: "Tailwind CSS", level: 90 },
     { name: "Material UI", level: 90 },
@@ -137,7 +141,7 @@ export default function Portfolio() {
                     transition={{ delay: 0.3, duration: 0.5 }}
                     className="text-5xl md:text-7xl font-bold mt-2"
                   >
-                    <span className="block">Software</span>
+                    <span className="block">AI & Automation</span>
                     <span className="block mt-2 bg-gradient-to-r from-purple-500 to-cyan-500 text-transparent bg-clip-text">
                       Engineer
                     </span>
@@ -150,10 +154,10 @@ export default function Portfolio() {
                   transition={{ delay: 0.5 }}
                   className="text-gray-300 text-lg max-w-lg"
                 >
-                  Hi, I&apos;m Salon Gautam – a Software Engineer from Nepal. I
-                  build dynamic web and mobile apps using React.js, Node.js,
-                  Next.js, and React Native. I&apos;m focused on creating seamless,
-                  user-friendly experiences. Let&apos;s turn your ideas into reality!{" "}
+                  Hi, I&apos;m Salon Gautam – an AI &amp; automation engineer from
+                  Nepal. I build and run production AI systems end to end, from a
+                  live AI voice receptionist to n8n automations, alongside the web
+                  and mobile apps around them.
                 </motion.p>
 
                 <motion.div
@@ -312,23 +316,21 @@ export default function Portfolio() {
               className="space-y-6"
             >
               <h3 className="text-2xl font-bold">
-                Software Engineer & AI Enthusiast
+                AI & Automation Engineer · Full-Stack Developer
               </h3>
 
               <p className="text-gray-300">
-                I&apos;m a passionate **Software Engineer** with 2+ years of
-                experience in building modern web and mobile applications. I
-                work across the entire technology stack - from **frontend** interfaces
-                and **backend** systems to **n8n automation** workflows, creating
-                comprehensive solutions that connect and streamline every part of the development process.
+                I build and run production AI systems end to end. I designed and
+                shipped a live AI voice receptionist that answers real phone calls
+                for dental practices: LLM integration, workflow automation,
+                retrieval over each practice&apos;s own knowledge, and
+                healthcare-grade privacy controls.
               </p>
 
               <p className="text-gray-300">
-                My journey in software development began with a curiosity about
-                how websites and apps function. Over time, I&apos;ve expanded my
-                skills to include both frontend and backend technologies,
-                constantly learning and adapting to deliver seamless digital
-                experiences.
+                I also build AI automations with n8n and Django, and lead
+                engineering on a US-based product. I like helping teams adopt AI
+                in ways that save measurable time and stay safe with client data.
               </p>
 
               <div className="grid grid-cols-2 gap-4 pt-4">
@@ -338,17 +340,17 @@ export default function Portfolio() {
                   </h4>
                   <p className="text-gray-300">B.S. Computer Science</p>
                   <p className="text-gray-400 text-sm">
-                    Kathmandu University, 2020
-                  </p>
+                    Kathmandu University, 2020 – 2025
+</p>
                 </div>
 
                 <div>
                   <h4 className="text-lg font-semibold text-cyan-400">
                     Experience
                   </h4>
-                  <p className="text-gray-300">2+ Years</p>
+                  <p className="text-gray-300">3+ Years</p>
                   <p className="text-gray-400 text-sm">
-                    Frontend & Backend Development
+                    AI, Full-Stack & Mobile Development
                   </p>
                 </div>
               </div>
@@ -375,16 +377,16 @@ export default function Portfolio() {
           <div className="mt-20 grid grid-cols-1 md:grid-cols-3 gap-8">
             {[
               {
-                icon: <Code className="h-8 w-8 text-purple-400" />,
+                icon: <Bot className="h-8 w-8 text-purple-400" />,
+                title: "AI & Automation",
+                description:
+                  "Bringing LLMs, voice AI and n8n workflows into real business processes, with privacy and quality controls built in.",
+              },
+              {
+                icon: <Code className="h-8 w-8 text-cyan-400" />,
                 title: "Web Development",
                 description:
                   "Building responsive, accessible, and performant web applications with modern technologies.",
-              },
-              {
-                icon: <Layers className="h-8 w-8 text-cyan-400" />,
-                title: "UI/UX Design",
-                description:
-                  "Creating intuitive and engaging user interfaces with a focus on user experience and accessibility.",
               },
               {
                 icon: <BookCopy className="h-8 w-8 text-pink-400" />,
@@ -456,7 +458,7 @@ export default function Portfolio() {
             >
               My{" "}
               <span className="bg-gradient-to-r from-purple-400 via-cyan-400 to-purple-400 bg-clip-text text-transparent">
-                Signature Project
+                Featured Projects
               </span>
             </motion.h2>
             
@@ -475,10 +477,82 @@ export default function Portfolio() {
               viewport={{ once: true }}
               className="mt-8 text-gray-300 max-w-3xl mx-auto text-lg leading-relaxed"
             >
-              A comprehensive full-stack solution showcasing advanced development capabilities, 
-              automation workflows, and enterprise-grade architecture. This project demonstrates 
-              my expertise in building scalable, user-centric platforms with cutting-edge technologies.
+              Production systems I designed and built end to end: a live AI voice
+              receptionist answering real phone calls, and a booking platform for a
+              New York car service.
             </motion.p>
+          </motion.div>
+
+          {/* AI voice receptionist: shown without a product name or link, by choice */}
+          <motion.div
+            initial={{ opacity: 0, y: 40 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.8 }}
+            viewport={{ once: true }}
+            className="max-w-7xl mx-auto mb-16"
+          >
+            <div className="group relative">
+              <div className="absolute -inset-1 bg-gradient-to-r from-cyan-600 to-purple-600 rounded-3xl blur opacity-25 group-hover:opacity-40 transition duration-1000"></div>
+              <div className="relative bg-gradient-to-br from-slate-900/95 to-slate-800/95 backdrop-blur-xl border border-white/10 rounded-3xl p-8 md:p-12">
+                <div className="flex flex-col md:flex-row md:items-center gap-6 mb-8">
+                  <div className="bg-gradient-to-br from-purple-600 to-cyan-600 w-20 h-20 rounded-2xl flex items-center justify-center shrink-0">
+                    <PhoneCall className="h-10 w-10 text-white" />
+                  </div>
+                  <div>
+                    <span className="text-sm font-semibold text-cyan-400">
+                      Founder · AI SaaS
+                    </span>
+                    <h3 className="text-3xl md:text-4xl font-bold text-white mt-1">
+                      AI Voice Receptionist for Dental Practices
+                    </h3>
+                  </div>
+                </div>
+
+                <div className="grid md:grid-cols-2 gap-8">
+                  <div>
+                    <h4 className="text-xl font-bold text-cyan-400 mb-4">What it does</h4>
+                    <div className="space-y-3">
+                      {[
+                        "Answers practices' phone calls in real time, books appointments and takes messages",
+                        "Answers questions from each practice's own knowledge base (retrieval over embeddings)",
+                        "Connects to Open Dental and Google Calendar scheduling, Stripe billing and live insurance checks",
+                        "Healthcare privacy built in: AI and recording disclosures, encrypted patient data, audit log, consent checks",
+                        "One platform serves many practices, each with its own number, voice, hours and rules",
+                      ].map((feature, index) => (
+                        <div key={index} className="flex items-start gap-3">
+                          <div className="mt-2 w-2 h-2 shrink-0 bg-gradient-to-r from-purple-400 to-cyan-400 rounded-full"></div>
+                          <span className="text-gray-300">{feature}</span>
+                        </div>
+                      ))}
+                    </div>
+                  </div>
+                  <div>
+                    <h4 className="text-xl font-bold text-cyan-400 mb-4">Tech Stack</h4>
+                    <div className="flex flex-wrap gap-2">
+                      {[
+                        "Gemini Live (Vertex AI)",
+                        "Twilio",
+                        "Speech-to-Text",
+                        "Django",
+                        "Next.js",
+                        "PostgreSQL + pgvector",
+                        "Redis",
+                        "Celery",
+                        "Docker",
+                        "700+ automated tests",
+                      ].map((tech, index) => (
+                        <span
+                          key={index}
+                          className="px-3 py-1.5 bg-gradient-to-r from-purple-500/20 to-cyan-500/20 border border-purple-500/30 text-cyan-300 rounded-lg text-sm font-medium"
+                        >
+                          {tech}
+                        </span>
+                      ))}
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
           </motion.div>
 
           {/* Main Project Showcase */}
@@ -538,7 +612,7 @@ export default function Portfolio() {
                       viewport={{ once: true }}
                       className="text-gray-200 text-lg max-w-2xl"
                     >
-                      Premium limousine service platform with comprehensive booking management and automation workflows
+                      Website and online booking for a New York black car and airport car service
                     </motion.p>
                   </div>
                 </div>
@@ -559,10 +633,10 @@ export default function Portfolio() {
                       <h4 className="text-xl font-bold text-cyan-400 mb-4">Core Features</h4>
                       <div className="space-y-3">
                         {[
-                          "Real-time booking management",
-                          "Admin dashboard & analytics",
-                          "Driver portal & route optimization",
-                          "Customer interface & payments"
+                          "Two-step booking with multi-stop routes, vehicle choice and round trips",
+                          "Customer accounts and booking history",
+                          "Admin dashboard and driver portal",
+                          "Fleet, service and airport pages (JFK, LGA, EWR) built for search"
                         ].map((feature, index) => (
                           <motion.div
                             key={index}
@@ -612,13 +686,13 @@ export default function Portfolio() {
                     className="text-center"
                   >
                     <a
-                      href="https://nyc-hilux-limo-demo.vercel.app/"
+                      href="https://www.nychiluxlimo.com/"
                       target="_blank"
                       rel="noopener noreferrer"
                       className="inline-flex items-center gap-3 px-8 py-4 bg-gradient-to-r from-purple-600 to-cyan-600 hover:from-purple-700 hover:to-cyan-700 text-white font-semibold rounded-xl shadow-lg hover:shadow-xl transform hover:scale-105 transition-all duration-300"
                     >
                       <ExternalLink className="h-5 w-5" />
-                      View Live Demo
+                      Visit Live Site
                       <motion.div
                         animate={{ x: [0, 5, 0] }}
                         transition={{ duration: 1.5, repeat: Infinity }}
@@ -735,11 +809,11 @@ export default function Portfolio() {
                   },
                   {
                     category: "AI & Automation",
-                    items: ["AI Automation", "n8n", "Workflow Integration", "API Automation"],
+                    items: ["Gemini / Vertex AI", "Voice AI & Speech-to-Text", "RAG & pgvector", "n8n", "Celery"],
                   },
                   {
                     category: "Tools",
-                    items: ["Git", "VS Code", "Figma", "Webpack", "Jest"],
+                    items: ["Git", "Docker", "GitHub Actions", "Figma", "Playwright"],
                   },
                 ].map((group, groupIndex) => (
                   <div key={groupIndex} className="mb-4">

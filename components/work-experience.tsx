@@ -12,119 +12,66 @@ interface ExperienceItem {
   description: string[]
   skills: string[]
   projectLink?: string
-  projectLink2?: string
+  linkLabel?: string
 }
 
 export default function WorkExperience() {
+  // Newest first; kept in step with the CV in public/salongautam.pdf.
   const experiences: ExperienceItem[] = [
+    {
+      title: "Full-Stack Developer (AI & Automation)",
+      company: "Life Science AI",
+      location: "Remote · Part-time",
+      period: "Jan 2026 - Present",
+      description: [
+        "Build AI agents that automate business operations, including a research assistant, a healthcare note-taking agent, and finance and executive reporting dashboards",
+        "Design n8n workflows that connect AI models to business tools and remove repetitive manual work",
+        "Develop Django backends with multi-tenant data separation, security reviews, monitoring and documented deployment and rollback",
+      ],
+      skills: ["AI Agents", "n8n", "Django", "Python", "LLMs", "Workflow Automation", "API Integration"],
+      projectLink: "https://life-science-ai-self.vercel.app/",
+      linkLabel: "Life Science AI",
+    },
+    {
+      title: "Lead Software Engineer",
+      company: "Neatly",
+      location: "USA · Hybrid",
+      period: "Apr 2025 - Present",
+      description: [
+        "Lead engineering for a cleaning-operations platform for vacation rentals: job scheduling, calendar, inspections, photo verification and damage reports",
+        "Built the web app in Next.js and the mobile app in React Native, with shared reusable components",
+        "Added an in-app AI assistant and help knowledge base for cleaners and property managers",
+        "Set up automated testing (unit, end-to-end and production smoke tests) to keep releases safe",
+      ],
+      skills: ["Next.js", "React Native", "TypeScript", "Tailwind CSS", "AI Assistant", "Playwright", "Vitest"],
+      projectLink: "https://neatlyhost.com/",
+      linkLabel: "Neatly",
+    },
+    {
+      title: "Frontend Developer",
+      company: "DMCLounge AI",
+      location: "Remote · Part-time",
+      period: "Jun 2025 - Aug 2026",
+      description: [
+        "Built and improved the frontend of an AI product with Next.js and Tailwind CSS",
+        "Integrated APIs for dynamic data and real-time user interactions",
+      ],
+      skills: ["Next.js", "TypeScript", "Tailwind CSS", "React Query", "API Integration"],
+      projectLink: "https://www.dmclounge.ai/",
+      linkLabel: "DMCLounge AI",
+    },
     {
       title: "React Native Developer",
       company: "Yaks Inc.",
-      location: "Kathmandu, Nepal",
-      period: "Sep 2024 - Nov 2024",
+      location: "Kathmandu, Nepal · Remote",
+      period: "Jan 2024 - Apr 2025",
       description: [
-        "Assisted a team of developers in building and maintaining a healthcare app that connects users with medical professionals",
-        "Worked with React Native,Tailwind Css and RESTful APIs , contributing to app stability and bug fixes",
-        "Optimized app performance, improving load times and response speed for a better user experience",
-        "Collaborated with healthcare professionals and the UX team to enhance the app interface and overall usability"
-      ],            
-      skills: ["React", "TypeScript", "Tailwind Css", "Redux", "RESTful APIs", "Responsive Design", "Performance Optimization"],
+        "Built a doctor appointment booking app in React Native with real-time booking, notifications and login",
+        "Improved the UI of Achivee.com, an event-hosting platform, using Next.js server-side rendering for speed",
+        "Worked with backend developers on API design and data flow",
+      ],
+      skills: ["React Native", "Next.js", "TypeScript", "Tailwind CSS", "REST APIs"],
     },
-    {
-        title: "Next JS Developer",
-        company: "Yaks Inc.",
-        location: "Kathmandu, Nepal",
-        period: "Nov 2024 - Feb 2025",
-        description: [
-            "Assisted a team of developers in building and maintaining Achivee.com, a central platform for event organization using Next.js",
-            "Implemented modern Next.js architecture with React and TypeScript to enhance app stability and performance",
-            "Optimized application performance, reducing load times and improving SEO with Next.js features",
-            "Collaborated with the UX team to refine the platform’s interface, boosting user engagement"
-          ],          
-        skills: ["Next.js", "TypeScript", "Redux", "Graphql", "Responsive Design",  "Performance Optimization"],
-      },
-      {
-        title: "Frontend Engineer (Web & Mobile)",
-        company: "Neatly",
-        location: "USA",
-        period: "April 2025 - Present",
-        description: [
-          "Worked with a team to design and develop a Cleaning Management System app for hosts and cleaners, improving task scheduling and real-time updates",
-          "Built responsive web and mobile interfaces using Next.js and React Native with TypeScript for unified cross-platform development",
-          "Integrated Firebase services including Firestore, FCM, and Authentication for real-time data sync and secure user management",
-          "Implemented WebSocket communication to enable live updates on task assignments and cleaning status",
-          "Enhanced UI consistency and responsiveness using TailwindCSS across web and mobile views",
-          "Collaborated with designers and stakeholders to refine UX and boost user engagement for both hosts and cleaners"
-        ],
-        skills: [
-          "Next.js",
-          "React Native",
-          "TypeScript",
-          "TailwindCSS",
-          "Firebase",
-          "FCM",
-          "WebSocket",
-          "Redux",
-          "Responsive Design",
-          "Performance Optimization"
-        ],
-        projectLink: "https://neatlyhost.com/",
-      }
-      ,{
-  title: "Freelance Next.js Developer",
-  company: "Travel Agency Management System",
-  location: "Remote",
-  period: " July 2025 - Present(Part-time)",
-  description: [
-    "Designed and developed a web-based Travel Agency Management System to streamline package listings, customer bookings, and inquiry handling",
-    "Built responsive and interactive interfaces with Next.js, TypeScript, and TailwindCSS, ensuring seamless usability across devices",
-    "Integrated React Query for efficient server-state management and real-time data fetching",
-    "Implemented authentication and role-based access for admins, agents, and customers",
-    "Optimized SEO and performance to improve discoverability and page load speed",
-    "Worked independently with clients to gather requirements, propose solutions, and deliver features on time"
-  ],
-  skills: [
-    "Next.js",
-    "TypeScript",
-    "TailwindCSS",
-    "React Query",
-    "Responsive Design",
-    "SEO Optimization",
-    "Authentication",
-    "API Integration",
-    "Client Communication"
-  ],
-  projectLink: "https://www.dmclounge.ai/",
-},
-    {
-  title: "Full Stack Developer (AI & Automation)",
-  company: "Neural Codex",
-  location: "Remote",
-  period: "March 2025 - Present",
-  description: [
-    "Developed intelligent AI agents using n8n workflow automation for seamless data processing and task automation",
-    "Built full-stack applications connecting frontend React interfaces with backend Node.js systems through n8n workflows",
-    "Implemented automated workflows that integrate with multiple APIs and services for end-to-end business process automation",
-    "Created responsive frontend dashboards for monitoring and managing AI agent performance and workflow execution",
-    "Designed and deployed scalable backend systems to support real-time data processing and agent communication",
-    "Integrated AI automation solutions with existing client systems to improve efficiency and reduce manual workload"
-  ],
-  skills: [
-    "n8n Workflow Automation",
-    "AI Agent Development",
-    "React",
-    "Node.js",
-    "Full Stack Development",
-    "API Integration",
-    "Workflow Design",
-    "Process Automation",
-    "Real-time Systems",
-    "REST APIs"
-  ],
-  projectLink: "https://life-science-ai-self.vercel.app/",
-}
-
-  
   ]
 
   return (
@@ -197,30 +144,17 @@ export default function WorkExperience() {
                             </span>
                           ))}
                         </div>
-                        {(exp.projectLink || exp.projectLink2) && (
+                        {exp.projectLink && (
                           <div className="mt-4 flex flex-wrap gap-3">
-                            {exp.projectLink && (
-                              <a
-                                href={exp.projectLink}
-                                target="_blank"
-                                rel="noopener noreferrer"
-                                className="inline-flex items-center gap-2 bg-[#00abf0] hover:bg-[#0090d0] text-white px-4 py-2 rounded-lg text-sm transition-colors"
-                              >
-                                <ExternalLink className="h-4 w-4" />
-                                {exp.company === "Neatly" ? "Neatly" : exp.company === "Travel Agency Management System" ? "DMC" : "Life Science AI"}
-                              </a>
-                            )}
-                            {exp.projectLink2 && (
-                              <a
-                                href={exp.projectLink2}
-                                target="_blank"
-                                rel="noopener noreferrer"
-                                className="inline-flex items-center gap-2 bg-purple-600 hover:bg-purple-700 text-white px-4 py-2 rounded-lg text-sm transition-colors"
-                              >
-                                <ExternalLink className="h-4 w-4" />
-                                DMC
-                              </a>
-                            )}
+                            <a
+                              href={exp.projectLink}
+                              target="_blank"
+                              rel="noopener noreferrer"
+                              className="inline-flex items-center gap-2 bg-[#00abf0] hover:bg-[#0090d0] text-white px-4 py-2 rounded-lg text-sm transition-colors"
+                            >
+                              <ExternalLink className="h-4 w-4" />
+                              {exp.linkLabel ?? exp.company}
+                            </a>
                           </div>
                         )}
                       </CardContent>
