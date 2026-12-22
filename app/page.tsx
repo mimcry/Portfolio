@@ -133,7 +133,7 @@ export default function Portfolio() {
                     transition={{ delay: 0.2 }}
                     className="text-cyan-400 font-medium"
                   >
-                    Hello, I&apos;m
+                    Hello, I&apos;m Salon Gautam
                   </motion.p>
                   <motion.h1
                     initial={{ opacity: 0, y: 20 }}
@@ -141,7 +141,7 @@ export default function Portfolio() {
                     transition={{ delay: 0.3, duration: 0.5 }}
                     className="text-5xl md:text-7xl font-bold mt-2"
                   >
-                    <span className="block">AI & Automation</span>
+                    <span className="block">AI</span>
                     <span className="block mt-2 bg-gradient-to-r from-purple-500 to-cyan-500 text-transparent bg-clip-text">
                       Engineer
                     </span>
@@ -154,10 +154,9 @@ export default function Portfolio() {
                   transition={{ delay: 0.5 }}
                   className="text-gray-300 text-lg max-w-lg"
                 >
-                  Hi, I&apos;m Salon Gautam – an AI &amp; automation engineer from
-                  Nepal. I build and run production AI systems end to end, from a
-                  live AI voice receptionist to n8n automations, alongside the web
-                  and mobile apps around them.
+                  I build agentic AI systems like voice receptionists, booking
+                  agents and computer-use automation, running in production for
+                  real businesses.
                 </motion.p>
 
                 <motion.div
