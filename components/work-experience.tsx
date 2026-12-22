@@ -29,7 +29,7 @@ export default function WorkExperience() {
         "Develop Django backends with multi-tenant data separation, security reviews, monitoring and documented deployment and rollback",
       ],
       skills: ["AI Agents", "n8n", "Django", "Python", "LLMs", "Workflow Automation", "API Integration"],
-      projectLink: "https://life-science-ai-self.vercel.app/",
+      projectLink: "https://www.lifescienceaiagents.com/",
       linkLabel: "Life Science AI",
     },
     {
