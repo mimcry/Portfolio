@@ -159,6 +159,23 @@ export default function Portfolio() {
                   real businesses.
                 </motion.p>
 
+                <motion.p
+                  initial={{ opacity: 0 }}
+                  animate={{ opacity: 1 }}
+                  transition={{ delay: 0.6 }}
+                  className="text-gray-300 text-lg"
+                >
+                  Founder of{" "}
+                  <Link
+                    href="https://aiverotech.vercel.app"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="text-cyan-400 font-medium hover:underline"
+                  >
+                    aiverotech.com
+                  </Link>
+                </motion.p>
+
                 <motion.div
                   initial={{ opacity: 0, y: 20 }}
                   animate={{ opacity: 1, y: 0 }}
