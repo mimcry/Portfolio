@@ -499,7 +499,7 @@ export default function Portfolio() {
                   </div>
                   <div>
                     <span className="text-sm font-semibold text-cyan-400">
-                      Founder · AI SaaS
+                      AI SaaS
                     </span>
                     <h3 className="text-3xl md:text-4xl font-bold text-white mt-1">
                       AI Voice Receptionist for Dental Practices
